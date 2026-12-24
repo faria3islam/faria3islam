@@ -6,8 +6,6 @@
 
 <!-- <p align="center"><a href="https://github.com/faria3islam">GitHub</a> · <a href="https://devpost.com/faria3islam">Website</a></p> -->
 
-<br/> -->
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=faria3islam&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156473031%3Fu%3Dada36dcb66097b1678720dcca6f8d08a5e674497%26v%3D4" alt="faria3islam projects visual" />
 </p>
