@@ -20,6 +20,10 @@
 <br/>
 
 <p align="center">
+  <img src="./tech-stack.svg" width="100%" alt="Tech stack. Cybersecurity: network security, packet analysis, malware triage, security automation, Wireshark, YARA, Assemblyline API. Software: Python, Java, C++, C, C#, JavaScript, SQL, PHP, React, HTML, CSS, SCSS, FastAPI, Flask, Pydantic, REST APIs, Node.js. Data and ML: R, scikit-learn, pandas, NumPy, xarray, GeoPandas, Jupyter Notebook, Matplotlib, Seaborn, Leaflet, Power BI, IBM watsonx.ai. Systems: Linux, Docker, shell scripting, PowerShell, Git, GitHub, Supabase, Netlify, Railway, Vercel." />
+</p>
+
+<p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=faria3islam&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F156473031%3Fu%3Dada36dcb66097b1678720dcca6f8d08a5e674497%26v%3D4" alt="faria3islam stack visual" />
 </p>
 
